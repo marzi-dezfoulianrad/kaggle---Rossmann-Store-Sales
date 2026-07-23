@@ -4,6 +4,10 @@
 
 Kaggle retail forecasting project for predicting daily sales across Rossmann stores. The work covers exploratory analysis, leakage-aware feature engineering, time-based validation, model comparison, error analysis, submission generation, and a standalone dashboard.
 
+## Live Dashboard
+
+[Open the interactive dashboard](https://marzi-dezfoulianrad.github.io/kaggle---Rossmann-Store-Sales/)
+
 ## Project Summary
 
 - Dataset: Kaggle Rossmann Store Sales
